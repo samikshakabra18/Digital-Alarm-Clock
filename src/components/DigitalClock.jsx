@@ -1,7 +1,14 @@
-import React, { useState, useEffect, useRef } from 'react';
-import alarmSound from '../assets/alarm-sound.wav';
+import { useState, useEffect, useRef } from "react";
+import alarmSound from "../../src/assets/alarmSound.wav";
 
-const audioRef =useRef(new Audio(alarmSound)); // your file path
+const DigitalClock = () => {
+    const [time, setTime] = useState(new Date());
+    const [alarmTime, setAlarmTime] = useState(null);
+    const [isAlarmSet, setIsAlarmSet] = useState(false);
+    const [isAlarmRinging, setIsAlarmRinging] = useState(false);
+    // console.log(time.toLocaleTimeString("it-IT"));
+
+    const audioRef = useRef(new Audio(alarmSound)); // your file path
 
 
     useEffect(() => {
@@ -29,9 +36,8 @@ const audioRef =useRef(new Audio(alarmSound)); // your file path
         audioRef.current.pause();
         audioRef.current.currentTime = 0;
         setIsAlarmSet(false);
-        setIsAlarmRinging(false);
     }
-    
+
 
     // setInterval(()=>{
     //     setTime(new Date());
@@ -94,6 +100,6 @@ const audioRef =useRef(new Audio(alarmSound)); // your file path
 
     </div>
   )
-
+}
 
 export default DigitalClock

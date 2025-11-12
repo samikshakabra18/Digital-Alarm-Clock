@@ -1,14 +1,16 @@
-import { useState, useEffect } from 'react'
+import { useState } from 'react'
 import './App.css'
-import DigitalClock from './components/DigitalClock.jsx'
-import Footer from './components/Footer.jsx'
+import DigitalClock from './components/DigitalClock'
+import Footer from './components/Footer'
 
 function App() {
+  const [count, setCount] = useState(0)
+
   return (
-    <div>
-      <DigitalClock />
-      <Footer />
-    </div>
+    <>
+    <DigitalClock/>
+    <Footer />
+    </>
   )
 }
 

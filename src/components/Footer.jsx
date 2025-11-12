@@ -2,12 +2,11 @@ import React from 'react'
 
 const Footer = () => {
   return (
-    <div>
-        Deployed on November 12, 2025. During Hands-on-mern training. <br />
-        Created by Samiksha Kabra.
-        We've used ReactJS and TailwindCSS for building this Alarm Clock.
-        Hooks Used: useState, useEffect, useRef.
-    </div>
+   <div className='text-center p-2 text-gray-500'>
+Deployed on November 12, 2025 during Hands-On MERN Training Samiksha Kabra<br/>
+We've used ReactJS and TailwindCSS for building this Alarm Clock .< br/>
+Hooks Used: useState, useEffect, useRef
+</div>
   )
 }
 
